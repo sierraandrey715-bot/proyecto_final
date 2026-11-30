@@ -1,3 +1,5 @@
+![Dashboard comercial de RappiPlus](images/Dashboard_rappiplus.png)
+
 ## rappiplus-business-intelligence
 
 # 🚀 Proyecto RappiPlus: De Datos a Decisiones de Negocio
