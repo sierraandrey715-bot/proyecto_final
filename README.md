@@ -1,4 +1,5 @@
-# proyecto_final
+## rappiplus-business-intelligence
+
 # 🚀 Proyecto RappiPlus: De Datos a Decisiones de Negocio
 
 ## 📋 Descripción General
