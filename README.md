@@ -97,9 +97,9 @@ Asegúrate de tener instalado **Python 3.9+** y las siguientes librerías princi
    cd rappiplus-business-intelligence
 Instala las dependencias necesarias:
 
-```Bash```
+```Bash
 
-pip install pandas numpy scipy matplotlib seaborn jupyter
+pip install pandas numpy scipy matplotlib seaborn jupyter```
 Abre y ejecuta el análisis:
 Inicia Jupyter (jupyter notebook) o abre el archivo .ipynb directamente en Visual Studio Code, selecciona tu kernel de Python y ejecuta las celdas de arriba hacia abajo (Run All).
 
