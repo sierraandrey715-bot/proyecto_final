@@ -1,4 +1,4 @@
-![Dashboard comercial de RappiPlus](images/Dashboard_rappiplus.png)
+![Dashboard comercial de RappiPlus](Dashboard_rappiplus.png)
 
 ## rappiplus-business-intelligence
 
