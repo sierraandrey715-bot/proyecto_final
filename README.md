@@ -72,3 +72,47 @@ Usuarios únicos por etapa del flujo en la tabla `events`:
 2. **Optimizar el paso a información de pago (`add_payment_info`)**: Investigar fricciones justo después de iniciar el *checkout* (métodos de pago disponibles, errores de validación o costos adicionales visibles al final).
 3. **Atribuir el canal `desconocido` en marketing**: Reducir el 6.17 % de gasto sin canal identificado mejorando el etiquetado de campañas (`utm` / `id_campaña`).
 4. **Iterar el rediseño de *checkout* antes de un despliegue total**: Dado que el experimento A/B no mostró diferencia estadísticamente significativa en conversión, conviene evaluar métricas secundarias (tiempo de sesión, abandono por dispositivo) o probar ajustes más focalizados antes de reemplazar la experiencia actual.
+
+## ⚙️ Cómo ejecutar este proyecto y acceder a los datos
+
+### 1. Acceso a los datasets
+Los conjuntos de datos utilizados en este análisis provienen de un entorno educativo controlado (TripleTen) y combinan archivos planos (`.csv`) con consultas extraídas desde una base de datos relacional (**PostgreSQL**).
+
+* **Si el repositorio incluye la carpeta `/data`:** Los archivos `.csv` ya están listos para cargarse de forma local mediante rutas relativas.
+* **Si los datos se consultan desde servidor o enlaces externos:** Por políticas de privacidad y peso de archivos, las credenciales de conexión a PostgreSQL no se incluyen en el código público. Para replicar la carga, crea un archivo `.env` en la raíz del proyecto o reemplaza las variables de conexión con tus propias credenciales/archivos locales en la primera celda de configuración del notebook.
+
+### 2. Requisitos previos
+Asegúrate de tener instalado **Python 3.9+** y las siguientes librerías principales:
+* `pandas` y `numpy` (manipulación y limpieza de datos)
+* `scipy` y `statsmodels` (pruebas estadísticas e intervalos de confianza)
+* `matplotlib` y `seaborn` (visualización de datos)
+* `sqlalchemy` y `psycopg2` *(solo si te conectas directamente a PostgreSQL)*
+
+### 3. Pasos para ejecutar el notebook
+
+#### Opción A: Ejecución local (Jupyter Notebook o VS Code)
+1. **Clona este repositorio:**
+   ```bash
+   git clone [https://github.com/sierraandrey715-bot/rappiplus-business-intelligence.git](https://github.com/sierraandrey715-bot/rappiplus-business-intelligence.git)
+   cd rappiplus-business-intelligence
+Instala las dependencias necesarias:
+
+```Bash```
+
+pip install pandas numpy scipy matplotlib seaborn jupyter
+Abre y ejecuta el análisis:
+Inicia Jupyter (jupyter notebook) o abre el archivo .ipynb directamente en Visual Studio Code, selecciona tu kernel de Python y ejecuta las celdas de arriba hacia abajo (Run All).
+
+Opción B: Ejecución en la nube (Google Colab — sin instalación local)
+Descarga el archivo .ipynb de este repositorio (o ábrelo directamente desde GitHub en Google Colab).
+
+Sube los archivos .csv correspondientes al panel lateral de archivos de la sesión de Colab y actualiza la ruta de lectura si es necesario.
+
+Ejecuta todas las celdas desde el menú Entorno de ejecución > Ejecutar todas.
+
+
+### Ajustes rápidos según cada repositorio
+* **Para RappiPlus (`Proyecto_Final.ipynb`):** Deja tal cual la mención a PostgreSQL y añade al final una nota breve indicando que el archivo `.pbix` (Power BI) puede abrirse directamente con **Power BI Desktop** (gratuito en Windows).
+* **Para Experimento A/B y NovaRetail+:** Si en esos dos repositorios solo usaste archivos `.csv` (sin base de datos SQL), simplemente borra la mención a PostgreSQL, `sqlalchemy` y `psycopg2` para que las instrucciones coincidan exactamente con el código de cada notebook.
+
+¿Quieres que revisemos ahora el punto del **embudo de conversión de RappiPlus** o prefieres pasar directo
