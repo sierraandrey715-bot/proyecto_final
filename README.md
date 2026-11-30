@@ -110,9 +110,3 @@ Sube los archivos .csv correspondientes al panel lateral de archivos de la sesi�
 
 Ejecuta todas las celdas desde el menú Entorno de ejecución > Ejecutar todas.
 
-
-### Ajustes rápidos según cada repositorio
-* **Para RappiPlus (`Proyecto_Final.ipynb`):** Deja tal cual la mención a PostgreSQL y añade al final una nota breve indicando que el archivo `.pbix` (Power BI) puede abrirse directamente con **Power BI Desktop** (gratuito en Windows).
-* **Para Experimento A/B y NovaRetail+:** Si en esos dos repositorios solo usaste archivos `.csv` (sin base de datos SQL), simplemente borra la mención a PostgreSQL, `sqlalchemy` y `psycopg2` para que las instrucciones coincidan exactamente con el código de cada notebook.
-
-¿Quieres que revisemos ahora el punto del **embudo de conversión de RappiPlus** o prefieres pasar directo
